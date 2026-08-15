@@ -1,3 +1,5 @@
+
+
 # Formurai
 
 <div>
@@ -34,7 +36,6 @@ const form = document.querySelector('#login');
 const validator = new Formurai(form);
 validator.init(rules, errors);
 ```
-
 
 
 
@@ -121,7 +122,7 @@ To display an error, inside the container, define an element with the class form
 }
 
 .formurai-error .formurai-message {
-  display: none;
+  display: block;
 }
 
 .formurai-error input {
